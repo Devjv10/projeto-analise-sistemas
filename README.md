@@ -1,6 +1,6 @@
 # 📚 Trabalho de Análise e Projeto de Sistemas I
 
-## 👨‍🎓 Aluno(s)
+## 👨‍🎓 Aluno
 
  João Victor
 
