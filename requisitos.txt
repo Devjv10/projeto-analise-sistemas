@@ -1,0 +1,238 @@
+REQUISITOS FUNCIONAIS E NÃO FUNCIONAIS
+
+Questão 01 – Conta de Luz
+
+Requisitos Funcionais
+
+O sistema deve permitir cadastrar uma conta de luz.
+O sistema deve armazenar a data da leitura.
+O sistema deve armazenar o número da leitura.
+O sistema deve armazenar a quantidade de KW gastos no mês.
+O sistema deve armazenar o valor a pagar.
+O sistema deve armazenar a data do pagamento.
+O sistema deve calcular ou armazenar a média de consumo.
+O sistema deve permitir consultar o mês de menor consumo.
+O sistema deve permitir consultar o mês de maior consumo.
+O sistema deve listar as contas cadastradas.
+
+Requisitos Não Funcionais
+
+O sistema deve apresentar os dados de forma organizada.
+O sistema deve permitir fácil consulta das informações mensais.
+O sistema deve manter consistência nos valores cadastrados.
+O sistema deve possuir interface simples de uso.
+O sistema deve permitir manutenção futura dos dados.
+
+Questão 02 – TextoSaída
+
+Requisitos Funcionais
+
+O sistema deve permitir definir um texto.
+O sistema deve permitir configurar o tamanho da letra.
+O sistema deve permitir configurar a cor da fonte.
+O sistema deve permitir configurar a cor do fundo.
+O sistema deve permitir escolher o tipo de componente de exibição.
+O sistema deve exibir o texto conforme a configuração escolhida.
+
+Requisitos Não Funcionais
+
+O sistema deve aceitar somente cores válidas definidas no enunciado.
+O sistema deve possuir configuração simples.
+O sistema deve responder rapidamente às alterações.
+O sistema deve ser de fácil entendimento.
+O sistema deve apresentar o texto de forma visualmente clara.
+
+Questão 03 – Boneco em Movimento
+
+Requisitos Funcionais
+O sistema deve permitir cadastrar o nome do boneco.
+O sistema deve armazenar a posição X do boneco.
+O sistema deve armazenar a posição Y do boneco.
+O sistema deve armazenar a direção atual do boneco.
+O sistema deve permitir mover o boneco para cima.
+O sistema deve permitir mover o boneco para baixo.
+O sistema deve permitir mover o boneco para a direita.
+O sistema deve permitir mover o boneco para a esquerda.
+O sistema deve permitir exibir a posição atual do boneco.
+
+Requisitos Não Funcionais
+
+O sistema deve atualizar a posição do boneco corretamente.
+O sistema deve ser simples e intuitivo.
+O sistema deve permitir fácil manutenção.
+O sistema deve apresentar informações de forma clara.
+O sistema deve responder rapidamente aos comandos.
+Questão 04 – Horário de Remédios
+
+Requisitos Funcionais
+
+O sistema deve permitir cadastrar o nome do paciente.
+O sistema deve permitir cadastrar a data de início do tratamento.
+O sistema deve permitir cadastrar a quantidade de dias prescrita.
+O sistema deve permitir cadastrar a quantidade de vezes ao dia.
+O sistema deve permitir cadastrar a dosagem.
+O sistema deve permitir cadastrar o nome do remédio.
+O sistema deve sugerir os horários possíveis para tomar o remédio.
+O sistema deve permitir ao usuário escolher os melhores horários.
+O sistema deve informar até quando o remédio deve ser tomado.
+O sistema deve gerar uma planilha de horários.
+O sistema deve exibir a planilha de horários do dia.
+O sistema deve reorganizar os horários do dia em caso de atraso.
+
+Requisitos Não Funcionais
+
+O sistema deve apresentar os horários de forma organizada.
+O sistema deve ser fácil de usar em dispositivo móvel.
+O sistema deve manter consistência no controle dos horários.
+O sistema deve responder rapidamente às consultas do dia.
+O sistema deve facilitar o acompanhamento do tratamento.
+Questão 05 – Gastos Diários
+
+Requisitos Funcionais
+
+O sistema deve permitir cadastrar um gasto.
+O sistema deve armazenar o tipo do gasto.
+O sistema deve armazenar a data do gasto.
+O sistema deve armazenar o valor do gasto.
+O sistema deve armazenar a forma de pagamento.
+O sistema deve listar os gastos cadastrados.
+O sistema deve calcular o total dos gastos mensais.
+O sistema deve agrupar os gastos por tipo.
+O sistema deve exibir quanto foi gasto por forma de pagamento.
+
+Requisitos Não Funcionais
+
+O sistema deve apresentar os relatórios de forma organizada.
+O sistema deve garantir consistência dos valores cadastrados.
+O sistema deve possuir interface simples.
+O sistema deve facilitar consultas mensais.
+O sistema deve permitir expansão para novos tipos de gastos.
+Questão 06 – Comanda Eletrônica
+
+Requisitos Funcionais
+
+O sistema deve permitir cadastrar uma comanda.
+O sistema deve identificar a comanda por numeração.
+O sistema deve permitir registrar produtos consumidos.
+O sistema deve permitir registrar a quantidade de cada produto.
+O sistema deve consultar o valor unitário do produto.
+O sistema deve calcular o subtotal de cada item.
+O sistema deve calcular o valor total da compra.
+O sistema deve permitir finalizar a compra no caixa.
+O sistema deve exibir os itens registrados na comanda.
+
+Requisitos Não Funcionais
+
+O sistema deve processar a leitura da comanda rapidamente.
+O sistema deve apresentar os valores de forma clara.
+O sistema deve manter consistência no cálculo da compra.
+O sistema deve ser simples para uso dos atendentes e do caixa.
+O sistema deve permitir manutenção do cadastro de produtos.
+
+Questão 07 – Lista de Compras
+
+Requisitos Funcionais
+
+O sistema deve permitir cadastrar produtos da lista de compras.
+O sistema deve armazenar o nome do produto.
+O sistema deve armazenar a unidade de compra.
+O sistema deve armazenar a quantidade prevista para o mês.
+O sistema deve armazenar a quantidade efetivamente comprada.
+O sistema deve armazenar o preço estimado do produto.
+O sistema deve calcular o subtotal por produto.
+O sistema deve calcular o total da lista de compras.
+O sistema deve permitir atualizar o preço estimado.
+O sistema deve listar os produtos cadastrados.
+
+Requisitos Não Funcionais
+
+O sistema deve apresentar a lista de forma organizada.
+O sistema deve permitir atualização mensal dos preços.
+O sistema deve ser simples de utilizar.
+O sistema deve manter consistência nos cálculos.
+O sistema deve facilitar o controle mensal das compras.
+
+Questão 08 – Coleção de CDs
+
+Requisitos Funcionais
+
+O sistema deve permitir cadastrar um CD.
+O sistema deve armazenar o nome do cantor ou conjunto.
+O sistema deve armazenar o título do CD.
+O sistema deve armazenar o ano de lançamento.
+O sistema deve listar os CDs cadastrados.
+O sistema deve permitir consultar os dados de um CD.
+
+Requisitos Não Funcionais
+O sistema deve apresentar os dados de forma clara.
+O sistema deve ser simples de utilizar.
+O sistema deve facilitar a organização da coleção.
+O sistema deve permitir manutenção futura dos registros.
+O sistema deve garantir consistência nos dados cadastrados.
+Questão 09 – Coleção de CDs – Variação A
+
+Requisitos Funcionais
+
+O sistema deve permitir cadastrar um CD.
+O sistema deve armazenar o título do CD.
+O sistema deve armazenar o ano de lançamento.
+O sistema deve informar se o CD é coletânea.
+O sistema deve informar se o CD é duplo.
+O sistema deve permitir cadastrar vários músicos para um CD.
+O sistema deve permitir cadastrar as músicas de cada CD.
+O sistema deve armazenar o tempo de duração de cada faixa.
+O sistema deve listar os CDs de um determinado músico.
+O sistema deve informar em quais CDs está uma determinada música.
+O sistema deve listar as músicas de um CD.
+Requisitos Não Funcionais
+O sistema deve organizar corretamente os relacionamentos entre CD, músico e música.
+O sistema deve apresentar consultas de forma clara.
+O sistema deve permitir fácil manutenção da coleção.
+O sistema deve ser simples de utilizar.
+O sistema deve manter consistência entre músicas, músicos e CDs.
+
+Questão 10 – Sala de Reunião
+
+Requisitos Funcionais
+
+O sistema deve permitir cadastrar funcionários.
+O sistema deve armazenar o nome do funcionário.
+O sistema deve armazenar o cargo do funcionário.
+O sistema deve armazenar o ramal do funcionário.
+O sistema deve permitir cadastrar salas de reunião.
+O sistema deve armazenar o número da sala.
+O sistema deve armazenar a quantidade de lugares da sala.
+O sistema deve permitir agendar reuniões.
+O sistema deve armazenar data, horário, sala e assunto da reunião.
+O sistema deve permitir realocar uma reunião.
+O sistema deve permitir alterar sala, data e horário de uma reunião.
+O sistema deve consultar quais salas estão livres em determinada data e faixa de horário.
+O sistema deve listar as reuniões cadastradas.
+Requisitos Não Funcionais
+O sistema deve apresentar os horários de forma organizada.
+O sistema deve facilitar o controle das reservas.
+O sistema deve responder rapidamente às consultas de disponibilidade.
+O sistema deve ser simples de operar.
+O sistema deve manter consistência nas alocações e realocações.
+
+Questão 11 – Herança
+
+Requisitos Funcionais
+
+O sistema deve possuir uma superclasse para atributos comuns.
+O sistema deve armazenar nome e data de nascimento na superclasse.
+O sistema deve armazenar endereço na superclasse.
+O sistema deve armazenar telefones de contato na superclasse.
+O sistema deve permitir cadastrar um funcionário.
+O sistema deve permitir cadastrar um cliente.
+O sistema deve calcular a idade da pessoa.
+O sistema deve reajustar o salário do funcionário.
+O sistema deve promover o funcionário para um novo cargo.
+O sistema deve armazenar a profissão do cliente.
+
+Requisitos Não Funcionais
+O sistema deve reutilizar atributos e métodos comuns por meio de herança.
+O sistema deve manter boa organização das classes.
+O sistema deve facilitar manutenção futura.
+O sistema deve garantir clareza na separação entre superclasse e subclasses.
+O sistema deve manter consistência dos dados de pessoas, funcionários e clientes.
