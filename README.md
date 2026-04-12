@@ -2,7 +2,7 @@
 
 ## 👨‍🎓 Aluno
 
- João Victor
+ João Victor Araújo de Andrade
 
 
 ## 👨‍🏫 Professor
